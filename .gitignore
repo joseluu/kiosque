@@ -1,0 +1,8 @@
+# Les deux serveurs sont des depots a part, clones ici cote a cote.
+serveur-impression/
+serveur-olympus/
+
+# Environnement Python local.
+venv/
+__pycache__/
+*.pyc
